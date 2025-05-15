@@ -52,6 +52,11 @@ group :development, :test do
 end
 
 group :development do
+  # Language Server Protocol (LSP) support
+  gem "ruby-lsp"
+  gem "ruby-lsp-rails"
+  gem "erb_lint"
+
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
 end
@@ -61,3 +66,7 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+gem "rubocop", "~> 1.75", group: :development
+
+gem "solargraph", "~> 0.54.3", group: :development
