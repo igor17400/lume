@@ -7,3 +7,8 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+Quote.create!([
+  { quote: "Simplicity is the soul of efficiency.", author: "Austin Freeman" },
+  { quote: "Rails is magic. But it's also muscle.", author: "You" },
+  { quote: "Programs must be written for people to read.", author: "Harold Abelson" }
+])
