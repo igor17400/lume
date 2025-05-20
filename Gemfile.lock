@@ -273,7 +273,7 @@ GEM
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
     rake (13.2.1)
-    rbs (3.9.3)
+    rbs (3.9.4)
       logger
     rbtree (0.4.6)
     rdoc (6.13.1)
@@ -330,7 +330,7 @@ GEM
       websocket (~> 1.0)
     set (1.1.2)
     smart_properties (1.17.0)
-    solargraph (0.54.3)
+    solargraph (0.54.5)
       backport (~> 1.2)
       benchmark (~> 0.4)
       bundler (~> 2.0)
@@ -450,7 +450,7 @@ DEPENDENCIES
   ruby-lsp
   ruby-lsp-rails
   selenium-webdriver
-  solargraph (~> 0.54.3)
+  solargraph (~> 0.54.5)
   solid_cable
   solid_cache
   solid_queue
