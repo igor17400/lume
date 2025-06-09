@@ -73,4 +73,4 @@ end
 
 gem "rubocop", "~> 1.75", group: :development
 
-gem "solargraph", "~> 0.54.3", group: :development
+gem "solargraph", "~> 0.55.1", group: :development

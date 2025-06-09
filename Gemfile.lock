@@ -79,7 +79,7 @@ GEM
     backport (1.2.0)
     base64 (0.2.0)
     bcrypt_pbkdf (1.1.1)
-    benchmark (0.4.0)
+    benchmark (0.4.1)
     better_html (2.1.1)
       actionview (>= 6.0)
       activesupport (>= 6.0)
@@ -150,7 +150,7 @@ GEM
     jbuilder (2.13.0)
       actionview (>= 5.0.0)
       activesupport (>= 5.0.0)
-    json (2.12.0)
+    json (2.12.2)
     kamal (2.6.0)
       activesupport (>= 7.0)
       base64 (~> 0.2)
@@ -273,7 +273,7 @@ GEM
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
     rake (13.2.1)
-    rbs (3.9.3)
+    rbs (3.9.4)
       logger
     rbtree (0.4.6)
     rdoc (6.13.1)
@@ -295,7 +295,7 @@ GEM
       rubocop-ast (>= 1.44.0, < 2.0)
       ruby-progressbar (~> 1.7)
       unicode-display_width (>= 2.4.0, < 4.0)
-    rubocop-ast (1.44.1)
+    rubocop-ast (1.45.1)
       parser (>= 3.3.7.2)
       prism (~> 1.4)
     rubocop-performance (1.25.0)
@@ -330,7 +330,7 @@ GEM
       websocket (~> 1.0)
     set (1.1.2)
     smart_properties (1.17.0)
-    solargraph (0.54.3)
+    solargraph (0.55.1)
       backport (~> 1.2)
       benchmark (~> 0.4)
       bundler (~> 2.0)
@@ -450,7 +450,7 @@ DEPENDENCIES
   ruby-lsp
   ruby-lsp-rails
   selenium-webdriver
-  solargraph (~> 0.54.3)
+  solargraph (~> 0.55.1)
   solid_cable
   solid_cache
   solid_queue
