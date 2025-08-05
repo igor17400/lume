@@ -71,6 +71,6 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "rubocop", "~> 1.75", group: :development
+gem "rubocop", "~> 1.79", group: :development
 
 gem "solargraph", "~> 0.54.3", group: :development
